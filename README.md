@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A177F7&center=true&vCenter=true&width=940&lines=Hey+there!+I'm+Salih+aka+Cerebrux+%F0%9F%91%8B;Linux+Infrastructure+Expert+%7C+Tech+Enthusiast;Building+the+Future+with+Code+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A177F7&center=true&vCenter=true&width=940&lines=Hey+there!+I'm+Salih+aka+Cerebrux+%F0%9F%91%8B;Linux+Backend+Infrastructure+Expert+;Building+the+Future+with+Code+%F0%9F%9A%80" alt="Typing SVG" />
 </div>
 
 <p align="center">
@@ -118,10 +118,6 @@ var cerebrux = Profile{
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=cerebrux&theme=react-dark&hide_border=true&area=true" alt="Contribution Graph"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=cerebrux&theme=radical&hide_border=true&layout=compact" alt="WakaTime Stats"/>
-</p>
-
 ---
 
 ## 💬 Let's Connect!
@@ -133,10 +129,7 @@ var cerebrux = Profile{
 
 <p align="center">
   <a href="https://github.com/cerebrux">
-    <img src="https://img.shields.io/github/followers/cerebrux?label=Follow&style=social" alt="GitHub Followers"/>
-  </a>
-  <a href="https://twitter.com/cerebrux">
-    <img src="https://img.shields.io/twitter/follow/cerebrux?style=social" alt="Twitter Follow"/>
+    <img src="https://img.shields.io/github/followers/cerebrux?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=A177F7" alt="GitHub Followers"/>
   </a>
 </p>
 
